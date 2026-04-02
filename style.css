@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background: #f8fafc;
+    color: #1e293b;
+    line-height: 1.5;
+}
+
+.header{
+    background: white;
+    padding: 1.5rem 2rem; 
+    display: flex;
+    justify-content: space-between; /*help in making hte left content left and right on right*/
+    align-items: center;
+}
+.header h1 {
+    font-size: 1.5rem;
+    font-weight:800;
+    color: #1e293b;
+}
+.header-controls{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+
+
+}
