@@ -26,6 +26,37 @@ body{
     display: flex;
     gap: 1rem;
     align-items: center;
+}
+.dropdown {
+    position: relative;
+    background: white;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 0.5rem 0.5rem;
+    font-size: medium;
+    cursor: pointer;
+}
+.date-picker {
+    background: white;
+     background: white;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 0.5rem 0.5rem;
+    font-size: medium;
+    display: flex;
+    align-items: center;
+    gap:0.5rem;
+}
+.export-btn{
+    background-color:rgb(236, 134, 9);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0.5rem 0.5rem;
+    font-size: medium;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
 
 
 }
