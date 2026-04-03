@@ -72,30 +72,34 @@ body {
     margin: 0 auto;
 }
 
-.dashboard{
+.dashboard {
     display: grid;
     grid-template-columns: 1fr 1fr 350px;
     gap: 2rem;
     margin-bottom: 2rem;
 }
-.card{
+
+.card {
     background: white;
     border-radius: 12px;
     padding: 1.5rem;
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
 }
-.card-header{
+
+.card-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
     margin-bottom: 1rem;
 }
-.card-title{
+
+.card-title {
     font-size: 1rem;
     font-weight: 700;
     color: #374151;
 }
-.card-menu{
+
+.card-menu {
     background: none;
     cursor: pointer;
     color: #9ca3af;
@@ -103,24 +107,72 @@ body {
     border: none;
 
 }
-.amount{
+
+.amount {
     font-size: 1.7rem;
     font-weight: 600;
-    margin-bottom:0.5rem;
+    margin-bottom: 0.5rem;
 }
-.income-amount{
+
+.income-amount {
     color: green;
 }
-.expense-amount{
-    color:#E66A7A;
+
+.expense-amount {
+    color: #E66A7A;
 }
-.change{
-    font-size:0.8rem;
+
+.change {
+    font-size: 0.8rem;
     color: rgb(126, 235, 126);
     gap: 0.08rem;
     display: flex;
     align-items: center;
+}
 
+.chart-section {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+}
 
-
+.chart-container {
+    height: 300px;
+    position: relative;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    padding: 1rem;
+    background: #f8fafc;
+    border-radius: 8px;
+    margin-top: 1rem;
+}
+.chart-bar{
+    width: 40px;
+    background: #e5e7eb;
+    border-radius: 4px 0 0;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+}
+.chart-bar.active{
+    background: linear-gradient( to top,#ea580c,#fb923c);
+}
+.chart-bar-income{
+    background-color: #10b981;
+    margin-bottom: 4px;
+    border-radius: 4px;
+}
+.chart-bar-expense{
+    background-color: #ea580c;
+    border-radius: 4px;
+}
+.chart-labels{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 0.5rem;
+    font-size: 0.75rem;
+    color: #6b7280;
 }
