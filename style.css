@@ -1,32 +1,37 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-body{
+
+body {
     font-family: 'Times New Roman', Times, serif;
     background: #f8fafc;
     color: #1e293b;
     line-height: 1.5;
 }
 
-.header{
+.header {
     background: white;
-    padding: 1.5rem 2rem; 
+    padding: 1.5rem 2rem;
     display: flex;
-    justify-content: space-between; /*help in making hte left content left and right on right*/
+    justify-content: space-between;
+    /*help in making hte left content left and right on right*/
     align-items: center;
 }
+
 .header h1 {
     font-size: 1.5rem;
-    font-weight:800;
+    font-weight: 800;
     color: #1e293b;
 }
-.header-controls{
+
+.header-controls {
     display: flex;
     gap: 1rem;
     align-items: center;
 }
+
 .dropdown {
     position: relative;
     background: white;
@@ -36,19 +41,21 @@ body{
     font-size: medium;
     cursor: pointer;
 }
+
 .date-picker {
     background: white;
-     background: white;
+    background: white;
     border: 1px solid #d1d5db;
     border-radius: 8px;
     padding: 0.5rem 0.5rem;
     font-size: medium;
     display: flex;
     align-items: center;
-    gap:0.5rem;
+    gap: 0.5rem;
 }
-.export-btn{
-    background-color:rgb(236, 134, 9);
+
+.export-btn {
+    background-color: rgb(236, 134, 9);
     color: white;
     border: none;
     border-radius: 8px;
@@ -57,6 +64,63 @@ body{
     display: flex;
     align-items: center;
     gap: 0.5rem;
+}
+
+.main-content {
+    padding: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.dashboard{
+    display: grid;
+    grid-template-columns: 1fr 1fr 350px;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+.card{
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+.card-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+.card-title{
+    font-size: 1rem;
+    font-weight: 700;
+    color: #374151;
+}
+.card-menu{
+    background: none;
+    cursor: pointer;
+    color: #9ca3af;
+    padding: 0.5rem;
+    border: none;
+
+}
+.amount{
+    font-size: 1.7rem;
+    font-weight: 600;
+    margin-bottom:0.5rem;
+}
+.income-amount{
+    color: green;
+}
+.expense-amount{
+    color:#E66A7A;
+}
+.change{
+    font-size:0.8rem;
+    color: rgb(126, 235, 126);
+    gap: 0.08rem;
+    display: flex;
+    align-items: center;
+
 
 
 }

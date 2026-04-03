@@ -10,35 +10,105 @@
 </head>
 
 <body>
-<div class="header">
-    <h1> Good morning, Niranjan ! </h1>
-    <div class="header-controls">
-        <div class="dropdown">
-            Daily <i class="fas fa-chevron-down"></i>
-        </div>
-        <div class="date-picker">
-            <i class="fas fa-calendar"></i> 
-            April 2 2026
-        </div>
-        <div class="export-btn">
-        <i class ="fas fa-download"></i>
-        Export 
+    <div class="header">
+        <h1> Good morning, Niranjan ! </h1>
+        <div class="header-controls">
+            <div class="dropdown">
+                Daily <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="date-picker">
+                <i class="fas fa-calendar"></i>
+                April 2 2026
+            </div>
+            <div class="export-btn">
+                <i class="fas fa-download"></i>
+                Export
+            </div>
         </div>
     </div>
-</div>
-<div class="main-content">
-    <div class="dashboard">
+    <div class="main-content">
+        <div class="dashboard">
+            <div class="card">
+                <div class="card-header">
+                    <h3 class="card-title">Monthly Income</h3>
+                    <button class="card-menu"><i class="fas fa-ellipsis-h"></i></button>
+                </div>
+                <div class="amount income-amount">Rs 235,000.00</div>
+                <div class="change">
+                    <i class="fas fa-arrow up"></i> 1% vs last month
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <h3 class="card-title">Monthly Expenses</h3>
+                    <button class="card-menu"><i class="fas fa-ellipsis-h"></i></button>
+                </div>
+                <div class="amount expense-amount">Rs 23,345.00</div>
+                <div class="change">
+                    <i class="fas fa-arrow up"></i> 1% vs last month
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-header">
+                    <h3 class="card-title">Savings</h3>
+                    <button class="card-menu" style="color: white;"><i class="fas fa-ellipsis-h"></i></button>
+                </div>
+                <div class="amount income-amount">Rs 90</div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="chart-section">
         <div class="card">
-            <h3 class="card-title"> Monthly Income </h3>
-            <button class="card-menu"><i class="fas fa-ellipsis-h"></i></button>
-        </div>
-        <div class="amount income-amount">Nrp 23,500.00</div>
-        <div class="change">
-            <i class="fas fa-arrow up"></i>
+            <div class="card-header">
+                <h3 class="card-title">OVERVIEW </h3>
+                <div style="display: flex; gap: 1rem;">
+                    <div class="dropdown">Yearly<i class="fas fa-chevron-down"></i></div>
+                    <button class="filter-button">
+                        <i class="fas fa-filter"></i>
+                        Filter
+                    </button>
+                </div>
+            </div>
+            <div class="chart-container">
+                <div class="chart-bar" style="height: 120px;"></div>
+                <div class="chart-bar" styel="height:80px"></div>
+                <div class="chart-bar active " style="height: 200px;"></div>
+                <div
+                    style="position: absolute; timeline-scope: -30px; left:50%;transform: translate(-50%); background: white; padding: 0.25rem 0.5rem; border-radius:4px ; box-shadow: 0 2px 8px rgba(0,0,0,0.1); font-size: 0.75rem;">
+                    <div style="font-weight: 600;"> Chaitra 2082 </div>
+                    <div style="color: lightgreen;"> Income: Nrp200 </div>
+                    <div style="color: #ea580c;"> Expenses: Nrp200 </div>
+                </div>
+                <div class="chart-bar-income" style=" height: 120px">
+                    <div class="chart-bar-expense" style=" height: 120px"></div>
+                    <div class="chart-bar" style="height: 150px;"></div>
+                    <div class="chart-bar" style="height: 90px;"></div>
+                    <div class="chart-bar" style="height: 100px;"></div>
+                    <div class="chart-bar" style="height: 40px;"></div>
+                    <div class="chart-bar" style="height: 120px;"></div>
+                    <div class="chart-bar" style="height: 100px;"></div>
+                    <div class="chart-bar" style="height: 100px;"></div>
+                    <div class="chart-bar" style="height: 130px;"></div>
+                </div>
+                <div class="chart-labels">
+                    <span>Jeeth</span>
+                    <span>Aasar</span>
+                    <span>Shrawan</span>
+                    <span>Bhadra</span>
+                    <span>Ashoj</span>
+                    <span>Kartik</span>
+                    <span>Mangsir</span>
+                    <span>Paush</span>
+                    <span>Falgun</span>
+                    <span>Chaitra</span>
+                </div>
+
+            </div>
         </div>
     </div>
-    
-</div>
+    </div>
 
 
 
